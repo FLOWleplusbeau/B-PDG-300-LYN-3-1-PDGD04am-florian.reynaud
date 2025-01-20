@@ -41,7 +41,7 @@ size_t uniq_array(void *array, size_t nmemb, size_t size,
     size_t uniq = 0;
     void *last_value = NULL;
 
-    qsort(array, nmemb, sizeof(int), compar);
+    qsort(array, nmemb, size, compar);
     for (int i = 0; i < nmemb; i++) {
         if (compar(&(array[i]), last_value) || i == 0) {
             uniq++;

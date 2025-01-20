@@ -19,7 +19,6 @@ static int compare(const void *a, const void *b)
     return 1;
 }
 
-
 void sort_int_array(int *array, size_t nmemb)
 {
     qsort(array, nmemb, sizeof(int), compare);
