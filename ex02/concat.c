@@ -11,10 +11,8 @@
 
 void concat_strings(const char *str1, const char *str2, char **res)
 {
-    size_t final_size = strlen(str1) + strlen(str2);
-
-    *res = malloc(sizeof(char) * (final_size + 1));
-    strcat(*res, str1);
+    *res = malloc(strlen(str1) + strlen(str2) + 1);
+    strcpy(*res, str1);
     strcat(*res, str2);
 }
 
