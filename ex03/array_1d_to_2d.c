@@ -8,7 +8,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-void array_1d_to_2d (const int *array, size_t height, size_t width, int ***res )
+void array_1d_to_2d(const int *array, size_t height, size_t width, int ***res )
 {
     int k = 0;
 
@@ -22,7 +22,7 @@ void array_1d_to_2d (const int *array, size_t height, size_t width, int ***res )
     }
 }
 
-void array_2d_free (int **array, size_t height, size_t width)
+void array_2d_free(int **array, size_t height, size_t width)
 {
     for (int i = 0; i < height; i++) {
         free(array[i]);

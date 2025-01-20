@@ -9,7 +9,7 @@
 #include <stdlib.h>
 #include "concat.h"
 
-void concat_strings ( const char *str1, const char *str2, char **res)
+void concat_strings(const char *str1, const char *str2, char **res)
 {
     size_t final_size = strlen(str1) + strlen(str2);
 
@@ -18,7 +18,7 @@ void concat_strings ( const char *str1, const char *str2, char **res)
     strcat(*res, str2);
 }
 
-void concat_struct (concat_t *str)
+void concat_struct(concat_t *str)
 {
     concat_strings(str->str1, str->str2, &str->res);
 }
